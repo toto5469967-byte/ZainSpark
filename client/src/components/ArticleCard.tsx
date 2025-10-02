@@ -52,14 +52,16 @@ export default function ArticleCard({
       </div>
 
       <CardHeader>
-        <h3
-          className={`font-bold leading-tight ${
-            featured ? "text-2xl md:text-3xl" : "text-xl"
-          }`}
-          data-testid={`text-title-${id}`}
-        >
-          {title}
-        </h3>
+        <div className="flex items-start justify-between gap-2 mb-2">
+          <h3
+            className={`font-bold leading-tight ${
+              featured ? "text-2xl md:text-3xl" : "text-xl"
+            }`}
+            data-testid={`text-title-${id}`}
+          >
+            {title}
+          </h3>
+        </div>
       </CardHeader>
 
       <CardContent>

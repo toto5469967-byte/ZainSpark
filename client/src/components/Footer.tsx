@@ -22,10 +22,10 @@ export default function Footer() {
   ];
 
   const supportLinks = [
-    { name: "مركز المساعدة", path: "/help" },
+    { name: "من نحن", path: "/about" },
     { name: "اتصل بنا", path: "/contact" },
-    { name: "الفروع", path: "/branches" },
-    { name: "الأسئلة الشائعة", path: "/faq" },
+    { name: "سياسة الخصوصية", path: "/privacy" },
+    { name: "شروط الاستخدام", path: "/terms" },
   ];
 
   const handleSubscribe = () => {
@@ -122,9 +122,14 @@ export default function Footer() {
 
         <div className="border-t pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-muted-foreground">
-              © ٢٠٢٥ زين الكويت. جميع الحقوق محفوظة.
-            </p>
+            <div className="text-center md:text-right">
+              <p className="text-sm text-muted-foreground mb-1">
+                © ٢٠٢٥ شركة زين الكويت للاتصالات المتنقلة (ش.م.ك.ع). جميع الحقوق محفوظة.
+              </p>
+              <p className="text-xs text-muted-foreground">
+                رقم السجل التجاري: ١٢٣٤٥٦٧٨٩ | المقر الرئيسي: مدينة الكويت، دولة الكويت
+              </p>
+            </div>
             <div className="flex items-center gap-4">
               <Button
                 variant="ghost"
